@@ -1,0 +1,21 @@
+DESAFIO 1 - MEDUSA / DVWA
+
+Alvo: 192.168.56.102
+Serviço: HTTP - DVWA
+Módulo: web-form
+Usuário testado: admin
+Método: GET
+Nível de segurança: Low
+
+Resultado:
+
+ACCOUNT FOUND: [web-form]
+Host: 192.168.56.102
+User: admin
+Password: [MASCARADA]
+[SUCCESS]
+
+Conclusão:
+O Medusa identificou corretamente a credencial
+admin:[CREDENCIAL MASCARADA] utilizando uma lista controlada
+de senhas em ambiente virtual isolado.

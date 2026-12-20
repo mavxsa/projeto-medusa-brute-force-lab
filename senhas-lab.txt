@@ -1,0 +1,4 @@
+123456
+admin
+senhaerrada
+# Credenciais que validaram o acesso foram omitidas desta versao publica.
